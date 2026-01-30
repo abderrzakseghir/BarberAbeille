@@ -1,0 +1,58 @@
+[
+  {
+    "id": "rdv-1706123456789-abc123def",
+    "clientName": "Jean Dupont",
+    "clientPhone": "06 12 34 56 78",
+    "clientEmail": "jean.dupont@email.com",
+    "serviceId": "coupe-degrade",
+    "serviceName": "Coupe Dégradé",
+    "servicePrice": 22,
+    "date": "2024-02-01",
+    "time": "10:00",
+    "status": "confirmed",
+    "createdAt": "2024-01-28T14:30:00.000Z",
+    "notes": ""
+  },
+  {
+    "id": "rdv-1706123456790-def456ghi",
+    "clientName": "Lucas Martin",
+    "clientPhone": "06 98 76 54 32",
+    "clientEmail": "lucas.martin@email.com",
+    "serviceId": "pack-complet",
+    "serviceName": "Pack Complet",
+    "servicePrice": 45,
+    "date": "2024-02-01",
+    "time": "14:30",
+    "status": "confirmed",
+    "createdAt": "2024-01-28T15:00:00.000Z",
+    "notes": "Premier RDV chez vous !"
+  },
+  {
+    "id": "rdv-1706123456791-ghi789jkl",
+    "clientName": "Pierre Durand",
+    "clientPhone": "07 11 22 33 44",
+    "clientEmail": "pierre.durand@email.com",
+    "serviceId": "barbe-royale",
+    "serviceName": "Barbe Royale",
+    "servicePrice": 20,
+    "date": "2024-01-30",
+    "time": "11:00",
+    "status": "completed",
+    "createdAt": "2024-01-27T09:00:00.000Z",
+    "notes": ""
+  },
+  {
+    "id": "rdv-1706123456792-jkl012mno",
+    "clientName": "Thomas Bernard",
+    "clientPhone": "06 55 44 33 22",
+    "clientEmail": "thomas@email.com",
+    "serviceId": "coupe-homme",
+    "serviceName": "Coupe Homme",
+    "servicePrice": 18,
+    "date": "2024-01-29",
+    "time": "15:00",
+    "status": "cancelled",
+    "createdAt": "2024-01-26T16:00:00.000Z",
+    "notes": ""
+  }
+]

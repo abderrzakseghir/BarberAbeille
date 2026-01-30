@@ -1,0 +1,46 @@
+[
+  {
+    "id": "prod-1706123456789-abc123def",
+    "name": "Cire Coiffante Matte",
+    "description": "Cire à tenue forte pour un effet mat naturel. Parfait pour les coupes courtes et les dégradés.",
+    "price": 18.50,
+    "imageUrl": "https://example.blob.vercel-storage.com/products/cire-matte.jpg",
+    "stock": 15,
+    "category": "cire",
+    "available": true,
+    "createdAt": "2024-01-25T10:30:00.000Z"
+  },
+  {
+    "id": "prod-1706123456790-def456ghi",
+    "name": "Huile à Barbe Premium",
+    "description": "Huile nourrissante aux huiles essentielles. Adoucit la barbe et hydrate la peau.",
+    "price": 22.00,
+    "imageUrl": "https://example.blob.vercel-storage.com/products/huile-barbe.jpg",
+    "stock": 8,
+    "category": "huile",
+    "available": true,
+    "createdAt": "2024-01-25T11:00:00.000Z"
+  },
+  {
+    "id": "prod-1706123456791-ghi789jkl",
+    "name": "Shampoing Anti-Pelliculaire",
+    "description": "Formule douce pour cuir chevelu sensible. Résultats visibles dès la première utilisation.",
+    "price": 14.90,
+    "imageUrl": "https://example.blob.vercel-storage.com/products/shampoing.jpg",
+    "stock": 20,
+    "category": "shampoing",
+    "available": true,
+    "createdAt": "2024-01-25T11:30:00.000Z"
+  },
+  {
+    "id": "prod-1706123456792-jkl012mno",
+    "name": "Peigne en Bois",
+    "description": "Peigne artisanal en bois de hêtre. Anti-statique et doux pour les cheveux.",
+    "price": 12.00,
+    "imageUrl": "https://example.blob.vercel-storage.com/products/peigne.jpg",
+    "stock": 5,
+    "category": "accessoire",
+    "available": true,
+    "createdAt": "2024-01-25T12:00:00.000Z"
+  }
+]

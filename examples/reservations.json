@@ -1,0 +1,35 @@
+[
+  {
+    "id": "res-1706123456789-abc123def",
+    "productId": "prod-1706123456789-abc123def",
+    "productName": "Cire Coiffante Matte",
+    "clientName": "Karim Benzema",
+    "clientPhone": "06 77 88 99 00",
+    "clientEmail": "karim@email.com",
+    "quantity": 2,
+    "status": "pending",
+    "createdAt": "2024-01-29T10:00:00.000Z"
+  },
+  {
+    "id": "res-1706123456790-def456ghi",
+    "productId": "prod-1706123456790-def456ghi",
+    "productName": "Huile à Barbe Premium",
+    "clientName": "Antoine Griezmann",
+    "clientPhone": "06 11 22 33 44",
+    "clientEmail": "antoine@email.com",
+    "quantity": 1,
+    "status": "ready",
+    "createdAt": "2024-01-28T15:00:00.000Z"
+  },
+  {
+    "id": "res-1706123456791-ghi789jkl",
+    "productId": "prod-1706123456791-ghi789jkl",
+    "productName": "Shampoing Anti-Pelliculaire",
+    "clientName": "Kylian Mbappe",
+    "clientPhone": "07 99 88 77 66",
+    "clientEmail": "kylian@email.com",
+    "quantity": 1,
+    "status": "collected",
+    "createdAt": "2024-01-27T11:00:00.000Z"
+  }
+]

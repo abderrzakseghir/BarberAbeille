@@ -1,0 +1,98 @@
+[
+  {
+    "id": "coupe-homme",
+    "name": "Coupe Homme",
+    "description": "Coupe classique avec tondeuse et ciseaux",
+    "duration": 30,
+    "price": 18,
+    "category": "coupe"
+  },
+  {
+    "id": "coupe-enfant",
+    "name": "Coupe Enfant (-12 ans)",
+    "description": "Coupe adaptée aux plus jeunes",
+    "duration": 20,
+    "price": 12,
+    "category": "coupe"
+  },
+  {
+    "id": "coupe-degrade",
+    "name": "Coupe Dégradé",
+    "description": "Dégradé américain, fade ou skin fade",
+    "duration": 45,
+    "price": 22,
+    "category": "coupe"
+  },
+  {
+    "id": "coupe-luxe",
+    "name": "Coupe Luxe",
+    "description": "Coupe avec massage crânien et serviette chaude",
+    "duration": 50,
+    "price": 28,
+    "category": "coupe"
+  },
+  {
+    "id": "barbe",
+    "name": "Taille de Barbe",
+    "description": "Taille et sculpture de barbe au rasoir",
+    "duration": 20,
+    "price": 12,
+    "category": "barbe"
+  },
+  {
+    "id": "barbe-royale",
+    "name": "Barbe Royale",
+    "description": "Taille barbe + serviette chaude + huile de soin",
+    "duration": 35,
+    "price": 20,
+    "category": "barbe"
+  },
+  {
+    "id": "rasage-tete",
+    "name": "Rasage Tête Complète",
+    "description": "Rasage au rasoir avec serviette chaude",
+    "duration": 30,
+    "price": 18,
+    "category": "barbe"
+  },
+  {
+    "id": "soin-visage",
+    "name": "Soin du Visage",
+    "description": "Nettoyage, gommage et hydratation",
+    "duration": 25,
+    "price": 15,
+    "category": "soin"
+  },
+  {
+    "id": "coloration",
+    "name": "Coloration Barbe/Cheveux",
+    "description": "Coloration naturelle pour couvrir les cheveux blancs",
+    "duration": 45,
+    "price": 25,
+    "category": "soin"
+  },
+  {
+    "id": "pack-complet",
+    "name": "Pack Complet",
+    "description": "Coupe + Barbe Royale + Soin visage - Le must !",
+    "duration": 75,
+    "price": 45,
+    "category": "pack"
+  },
+  {
+    "id": "pack-express",
+    "name": "Pack Express",
+    "description": "Coupe + Barbe simple - Parfait entre midi et deux",
+    "duration": 40,
+    "price": 28,
+    "category": "pack"
+  },
+  {
+    "id": "pack-mariage",
+    "name": "Pack Mariage",
+    "description": "Préparation complète pour le grand jour",
+    "duration": 90,
+    "price": 60,
+    "category": "pack"
+  }
+]
